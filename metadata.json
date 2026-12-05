@@ -1,0 +1,6 @@
+{
+  "name": "Cafe Leto's — Lahore",
+  "description": "Experience the Taste of Excellence at Cafe Leto's in Shahdara Town, Lahore. Gourmet burgers, stone-baked pizzas, signature steaks, main course, deals, and birthday celebrations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
